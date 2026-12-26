@@ -1,0 +1,6 @@
+{
+  "name": "Orango",
+  "description": "A clean, minimal orange-and-white real-time messaging app for private chats and group conversations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
